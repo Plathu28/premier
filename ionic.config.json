@@ -1,0 +1,7 @@
+{
+  "name": "Premier",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
